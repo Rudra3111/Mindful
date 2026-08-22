@@ -1,0 +1,6 @@
+{
+  "name": "Mindful",
+  "description": "An intelligent digital wellness and focus management platform with real-time screen time analytics, distraction blocker, focus points rewards, and customizable wellness goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
